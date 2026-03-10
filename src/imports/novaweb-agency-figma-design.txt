@@ -1,0 +1,424 @@
+Design a complete premium agency website in Figma for a company called “NovaWeb”.
+
+NovaWeb is a frontend development and growth studio that builds modern digital products for startups and technology companies.
+
+The design should feel like a world-class digital product studio.
+
+The visual language should be inspired by modern premium studio websites such as:
+
+• roro.io
+• locomotive.ca
+• finsweet.com
+• framer.com
+• vercel.com
+• apple.com
+
+Do NOT copy these websites directly, but adapt their design philosophy.
+
+Focus on:
+
+clean layouts
+large whitespace
+strong typography
+visual storytelling
+minimal content
+
+Avoid flashy Web3 neon aesthetics.
+
+The design should feel calm, elegant, and premium.
+
+---
+
+DESIGN STYLE
+
+Minimal  
+Premium  
+Product-focused  
+Modern tech studio  
+Clean and spacious  
+
+Prioritize visuals rather than long paragraphs.
+
+Every section should feel intentional and spacious.
+
+---
+
+COLOR SYSTEM
+
+Primary background
+#FFFFFF
+
+Secondary background
+#F6F6F7
+
+Dark contrast sections
+#0A0A0A
+
+Primary text
+#111111
+
+Secondary text
+#6B6B6B
+
+Accent
+#111111
+
+Use soft shadows and subtle gradients.
+
+The interface should feel similar to Apple product pages and Vercel design systems.
+
+---
+
+TYPOGRAPHY
+
+Primary font
+
+Neue Montreal
+
+Fallback fonts
+
+Inter
+Satoshi
+
+Typography scale
+
+Hero title
+80–96px
+
+Section titles
+40–48px
+
+Subtitles
+22–24px
+
+Body text
+16–18px
+
+Use short statements rather than long paragraphs.
+
+Example hero copy:
+
+Design.
+Build.
+Scale.
+
+---
+
+LAYOUT GRID
+
+Desktop
+
+12-column grid
+Max width 1280px
+
+Tablet
+
+8-column grid
+
+Mobile
+
+4-column grid
+
+Spacing system
+
+8px base grid.
+
+Section spacing
+
+120–160px vertical spacing.
+
+---
+
+DESIGN SYSTEM
+
+Create a full design system page that includes:
+
+Typography scale  
+Color tokens  
+Spacing tokens  
+Button styles  
+Input styles  
+Card styles  
+Icon styles  
+
+Create reusable components.
+
+---
+
+COMPONENT LIBRARY
+
+Create reusable components with Auto Layout and variants.
+
+Components include:
+
+Navigation bar  
+Buttons (primary, secondary)  
+Cards  
+Project cards  
+Feature cards  
+Pricing cards  
+Form inputs  
+Footer  
+
+Buttons should have hover and pressed states.
+
+Cards should have subtle elevation and hover interactions.
+
+---
+
+INTERACTION PRINCIPLES
+
+Design subtle premium interactions.
+
+Examples:
+
+card hover elevation
+image zoom on hover
+button hover glow
+smooth transitions
+parallax visuals
+scroll reveal animations
+
+Animations should feel elegant and smooth.
+
+---
+
+HERO SECTION
+
+Create a cinematic hero.
+
+Background visual:
+
+A large semi-transparent digital globe.
+
+The globe should be:
+
+wireframe style
+thin white grid lines
+low opacity
+soft glow
+
+The globe should sit behind the hero text and fill the background.
+
+Hero text centered:
+
+NovaWeb
+
+Design.
+Build.
+Scale.
+
+Short description:
+
+We build modern digital experiences for startups and technology companies.
+
+Buttons
+
+Start a Project
+Explore Work
+
+---
+
+HOMEPAGE SECTIONS
+
+Hero
+
+Concept Builds
+
+Capabilities
+
+Tech Stack
+
+Process
+
+Testimonials
+
+Final CTA
+
+Use large visual spacing between sections.
+
+---
+
+CONCEPT BUILDS SECTION
+
+Showcase internal design concepts.
+
+Projects:
+
+SaaS Dashboard Concept
+Startup Landing Page Concept
+Ecommerce UI Concept
+
+Each project card should include:
+
+large UI preview
+project title
+technology tags
+
+Cards should have hover elevation.
+
+---
+
+CAPABILITIES SECTION
+
+Three columns:
+
+Build Websites
+Launch Products
+Scale Growth
+
+Each column should include:
+
+icon
+short description
+
+---
+
+TECH STACK SECTION
+
+Create a grid of technology cards.
+
+Technologies:
+
+React
+Next.js
+TypeScript
+Tailwind
+Figma
+Webflow
+Google Ads
+Meta Ads
+
+Icons should be monochrome.
+
+Cards should have subtle hover animation.
+
+---
+
+PROCESS SECTION
+
+Three steps:
+
+Discover
+Design
+Launch
+
+Use large step numbers in the background.
+
+---
+
+FINAL CTA
+
+Headline
+
+Let’s Build Something Incredible
+
+Buttons
+
+Start a Project
+Book a Call
+
+---
+
+GENERATE ALL WEBSITE PAGES
+
+Create layouts for the following pages.
+
+Homepage
+
+Hero
+Concept Builds
+Capabilities
+Tech Stack
+Process
+Testimonials
+CTA
+
+Work Page
+
+Portfolio grid
+Case study previews
+Project pages
+
+Services Page
+
+Frontend development
+Product design
+Growth marketing
+
+Pricing Page
+
+Three pricing tiers
+Comparison table
+
+About Page
+
+Studio story
+Mission
+Team section
+
+Contact Page
+
+Project inquiry form
+Contact information
+
+Blog Page
+
+Article list
+Featured articles
+Blog post template
+
+---
+
+FIGMA FILE STRUCTURE
+
+Organize the Figma file into pages.
+
+Design System
+
+Components
+
+Homepage
+
+Work
+
+Services
+
+Pricing
+
+About
+
+Contact
+
+Blog
+
+Use Auto Layout and component variants.
+
+---
+
+RESPONSIVE DESIGN
+
+Create responsive layouts for:
+
+Desktop 1440px
+Tablet 768px
+Mobile 375px
+
+Ensure layouts adapt smoothly across devices.
+
+---
+
+OVERALL FEEL
+
+NovaWeb should feel like a premium digital product studio.
+
+The design should combine:
+
+the layout philosophy of roro.io
+the immersive storytelling of locomotive.ca
+the interaction quality of finsweet
+the animation feel of framer
+the minimal clarity of Apple
+the product storytelling of Vercel
+
+Focus on elegant whitespace, strong typography, and immersive visuals.
